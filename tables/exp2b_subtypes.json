@@ -1,0 +1,82 @@
+{
+ "COMPARATIVE_ELLIPSIS|correlative_जितना": {
+  "n": 2
+ },
+ "CONJ_REDUCTION|shared_subject": {
+  "n": 28
+ },
+ "COPULA_OMISSION|headline_telegraphic": {
+  "n": 75,
+  "valid": 0
+ },
+ "COPULA_OMISSION|under_negation": {
+  "n": 4,
+  "valid": 0
+ },
+ "GAPPING_BACKWARD|verb_final_conjunct": {
+  "n": 487
+ },
+ "GAPPING_FORWARD|plain": {
+  "n": 57
+ },
+ "IMPERATIVE_NULL_SUBJECT|familiar_तुम": {
+  "n": 30,
+  "valid": 11
+ },
+ "IMPERATIVE_NULL_SUBJECT|honorific_आप": {
+  "n": 23,
+  "valid": 10
+ },
+ "NP_ELLIPSIS|adjective_stranded": {
+  "n": 5,
+  "valid": 5
+ },
+ "NP_ELLIPSIS|quantifier_stranded": {
+  "n": 74,
+  "valid": 70
+ },
+ "NP_ELLIPSIS|वाला_headless_participial": {
+  "n": 142,
+  "valid": 142
+ },
+ "NP_ELLIPSIS|वाला_other": {
+  "n": 20,
+  "valid": 1
+ },
+ "NULL_OBJECT|default_agreement": {
+  "n": 25,
+  "valid": 0
+ },
+ "NULL_OBJECT|feminine_agreement_with_silent_object": {
+  "n": 5,
+  "valid": 0
+ },
+ "NULL_OBJECT|plural_agreement_with_silent_object": {
+  "n": 1,
+  "valid": 0
+ },
+ "PRO_DROP_SUBJECT|1sg_discourse": {
+  "n": 41,
+  "valid": 2
+ },
+ "PRO_DROP_SUBJECT|1sg_shared_antecedent": {
+  "n": 16,
+  "valid": 15
+ },
+ "PRO_DROP_SUBJECT|2fam_discourse": {
+  "n": 252,
+  "valid": 0
+ },
+ "SLUICING|embedded_uncertainty": {
+  "n": 1
+ },
+ "STRIPPING|contrastive_bare": {
+  "n": 2
+ },
+ "VERB_STRANDING|plain": {
+  "n": 69
+ },
+ "VERB_STRANDING|with_भी": {
+  "n": 5
+ }
+}

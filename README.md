@@ -104,8 +104,49 @@ Detecting_Hindi_Ellipsis_at_Scale/
 │   ├── results_test/                 output of a test run
 │   └── results_full/                 output on all of IndicCorp v2 Hindi (the paper's run)
 │
+├── RULES.md                          catalogue of all 13 types / 34 subtypes (condition, confidence)
+├── AUDIT.md                          output of scripts/audit.py: every reported number recomputed
+├── scripts/                          scripts that build every table, figure and number in the paper
+│   ├── make_tables.py                Experiment 1 tables and numbers
+│   ├── exp2_validate.py              detector on HDTB: rates and agreement with reference labels
+│   ├── exp2_subtypes.py              subtype precision and precision-adjusted IndicCorp counts
+│   ├── exp2_error_taxonomy.py        false detections by linguistic cause
+│   ├── parse_indic_report.py         IndicCorp run report -> CSV/JSON in data/
+│   ├── make_tables_v2.py, make_tables_v3.py, make_figures.py, make_depfigs.py
+│   └── audit.py                      recomputes every reported number, writes AUDIT.md
+├── data/                             IndicCorp run summaries used by the scripts
+├── tables/                           generated tables (written by the scripts)
+├── annotation/                       manual annotation kit
+│   ├── GUIDELINES.md                 annotation protocol
+│   ├── annotator_A.csv, annotator_B.csv   blinded sample of 613 HDTB sentences (one file per annotator)
+│   ├── sample_key.csv                hidden key: stratum, detector output, treebank labels
+│   ├── make_sample.py                draws the stratified sample (add IndicCorp lines with --indiccorp)
+│   └── score.py                      Cohen's kappa and P/R/F1 with Wilson intervals
+│
 └── LICENSE
 ```
+
+### Reproducing the paper's numbers
+
+Install the package in `Experiment No. 1` (`pip install -e "Experiment No. 1"`), download UD_Hindi-HDTB, and run from the
+repository root:
+
+```bash
+python scripts/make_tables.py --ud_dir UD_Hindi-HDTB
+python scripts/exp2_validate.py --ud_dir UD_Hindi-HDTB
+python scripts/exp2_subtypes.py UD_Hindi-HDTB
+python scripts/exp2_error_taxonomy.py UD_Hindi-HDTB
+python scripts/parse_indic_report.py data/indiccorp_REPORT.md data
+python scripts/make_figures.py
+python scripts/make_tables_v2.py
+python scripts/make_tables_v3.py
+python scripts/make_depfigs.py UD_Hindi-HDTB
+python scripts/audit.py UD_Hindi-HDTB      # must report all checks passed
+```
+
+The treebank files used are byte-identical to UD releases v2.15–v2.18 (MD5 train `790e65ea12885aa840e138419082722a`,
+dev `44fb651c49367734dc25677bc2f902a6`, test `1e2718bd118b7bf9e6bec72e2c54de80`). The bootstrap with B = 1,000 (seed 1)
+takes about 3 minutes on a laptop CPU.
 
 > **Note on Experiment 1.** The `hindi-ellipsis` package also contains a weakly supervised transformer detector (teachers, Dawid–Skene label model, `train`, `detect`, `analyze`). That part is **not** used in the paper. The paper uses only the treebank reference labels, the treebank statistics and the trained annotator. See `Experiment No. 1/README.md` for the full package.
 
@@ -317,7 +358,15 @@ n̂_t = Σ_σ π̂σ · nσ        (only subtypes with mσ ≥ 15)
 
 These checks test whether a cue matches the configuration it was written for. They are **not** manual ellipsis judgements.
 
-### Do your own manual annotation
+### Manual annotation kit (`annotation/`)
+
+`annotation/GUIDELINES.md` is the protocol for building a gold standard. Two annotators each fill in one of
+`annotator_A.csv` / `annotator_B.csv` (613 blinded HDTB sentences, 150 of them negative under both procedures) without
+seeing `sample_key.csv`. `score.py` then computes inter-annotator agreement and, after adjudication, P/R/F1.
+IndicCorp lines can be added to the sample with `make_sample.py --indiccorp hi-*.txt`. No annotation has been done yet, and
+the paper reports none.
+
+### Do your own manual annotation (Experiment 2 sample)
 
 Open `results_full/annotation_sample.csv`, fill in `gold_is_ellipsis` (0/1) and `gold_type`, then run:
 

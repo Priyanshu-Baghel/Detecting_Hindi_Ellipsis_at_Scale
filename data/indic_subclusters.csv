@@ -1,0 +1,61 @@
+type,subcluster,size,subtype_mix,pattern
+COMPARATIVE_ELLIPSIS,0,1139,correlative_जितना:875; correlative_उतना_verbless:264,W W / W GEN / GEN W / W GEN W
+COMPARATIVE_ELLIPSIS,1,944,correlative_जितना:780; correlative_उतना_verbless:164,W W / W PUNCT W / W PUNCT / PUNCT W
+COMPARATIVE_ELLIPSIS,2,754,correlative_जितना:497; correlative_उतना_verbless:257,W W / W FOC / FOC W / W FOC W
+COMPARATIVE_ELLIPSIS,3,835,correlative_जितना:658; correlative_उतना_verbless:177,W W / V AUX / W V AUX / W V
+COMPARATIVE_ELLIPSIS,4,349,correlative_उतना_verbless:299; correlative_जितना:50,AUX W FOC / AUX W FOC W / AUX W / W AUX W
+COMPARATIVE_ELLIPSIS,5,909,correlative_जितना:831; correlative_उतना_verbless:78,W W / W CONJ W / W CONJ / CONJ W
+CONJ_REDUCTION,0,760,shared_subject:760,W PUNCT / W PUNCT W / PUNCT W / W W
+CONJ_REDUCTION,1,668,shared_subject:668,CONJ V / CONJ V AUX / AUX CONJ V / W W
+CONJ_REDUCTION,2,1324,shared_subject:1324,W W / W W W / AUX AUX / W AUX
+CONJ_REDUCTION,3,1426,shared_subject:1426,W W / W CASE V / CASE V / W CASE
+CONJ_REDUCTION,4,820,shared_subject:820,W CASE AUX / CASE AUX / W W / W W CASE AUX
+COPULA_OMISSION,0,598,headline_telegraphic:495; under_negation:103,FOC W / W W / W NEG / W CASE
+COPULA_OMISSION,1,1244,headline_telegraphic:1238; under_negation:6,W W / W W W / W CASE W / CASE W
+COPULA_OMISSION,2,1157,headline_telegraphic:1127; under_negation:30,W W / W GEN W / GEN W / W W GEN W
+COPULA_OMISSION,3,904,headline_telegraphic:886; under_negation:18,PUNCT W / W PUNCT W / W PUNCT / W W
+COPULA_OMISSION,4,535,headline_telegraphic:524; under_negation:11,CASE W GEN / CASE W GEN W / W CASE W GEN / W GEN W
+COPULA_OMISSION,5,552,headline_telegraphic:551; under_negation:1,W CASE_ERG / CASE_ERG W / W CASE_ERG W / CASE_ERG W W
+FRAGMENT_ANSWER,0,389,yes_no_plus_fragment:389,W PUNCT W / PUNCT W / W PUNCT / PUNCT W PUNCT
+FRAGMENT_ANSWER,1,511,yes_no_plus_fragment:511,W W W / NEG W W W / W W / NEG W W
+FRAGMENT_ANSWER,2,458,yes_no_plus_fragment:458,NEG W W / NEG W / W W / W QUANT W
+FRAGMENT_ANSWER,3,327,yes_no_plus_fragment:327,W W GEN / W W GEN W / W GEN W / W GEN
+FRAGMENT_ANSWER,4,501,yes_no_plus_fragment:501,W W PUNCT / W PUNCT / W W / W W W PUNCT
+FRAGMENT_ANSWER,5,1001,yes_no_plus_fragment:1001,NEG PUNCT / NEG W / NEG W PUNCT / W PUNCT
+GAPPING_BACKWARD,0,840,verb_final_conjunct:840,W W / W V / W V AUX / W CASE
+GAPPING_BACKWARD,1,491,verb_final_conjunct:491,CASE V / W CASE V / CASE V AUX / W CASE V AUX
+GAPPING_BACKWARD,2,914,verb_final_conjunct:914,W W / W CASE_ERG W / CASE_ERG W / W CASE_ERG
+GAPPING_BACKWARD,3,1818,verb_final_conjunct:1818,W W / W CASE / CASE W / W CASE W
+GAPPING_BACKWARD,4,936,verb_final_conjunct:936,W PUNCT / W PUNCT W / PUNCT W / W W
+GAPPING_FORWARD,0,467,plain:450; with_particle:17,CONJ PRON / AUX CONJ PRON / CONJ PRON W / AUX CONJ PRON W
+GAPPING_FORWARD,1,1054,plain:1043; with_particle:11,W PUNCT W / PUNCT W / W W / W PUNCT
+GAPPING_FORWARD,2,698,plain:692; with_particle:6,V CONJ W / W W / V CONJ / W V CONJ
+GAPPING_FORWARD,3,1324,plain:1295; with_particle:29,W W / W CASE / W W W / CASE W
+GAPPING_FORWARD,4,770,plain:716; with_particle:54,W W / W CASE / FOC W / W FOC
+GAPPING_FORWARD,5,681,plain:633; with_particle:48,PUNCT CONJ / W W / AUX PUNCT CONJ / AUX PUNCT
+IMPERATIVE_NULL_SUBJECT,0,674,honorific_आप:656; familiar_तुम:18,W V PUNCT / W V / V PUNCT / W W
+IMPERATIVE_NULL_SUBJECT,1,899,familiar_तुम:743; honorific_आप:156,W W / W PUNCT / W PUNCT W / PUNCT W
+IMPERATIVE_NULL_SUBJECT,2,1088,familiar_तुम:607; honorific_आप:481,W W / PRON W / W AUX / AUX AUX
+IMPERATIVE_NULL_SUBJECT,3,1096,familiar_तुम:629; honorific_आप:467,W W / W GEN / GEN W / W GEN W
+IMPERATIVE_NULL_SUBJECT,4,465,familiar_तुम:300; honorific_आप:165,PUNCT PUNCT / PUNCT PUNCT W / W PUNCT PUNCT / PUNCT PUNCT PUNCT
+IMPERATIVE_NULL_SUBJECT,5,773,familiar_तुम:616; honorific_आप:157,W W / W CONJ W / W CONJ / CONJ W
+NP_ELLIPSIS,0,516,वाला_headless_participial:402; वाला_other:112; quantifier_stranded:2,VALA GEN / VALA GEN W / W VALA GEN / W VALA GEN W
+NP_ELLIPSIS,1,496,वाला_headless_participial:353; वाला_other:143,VALA CASE / VALA CASE W / W VALA CASE / W VALA CASE W
+NP_ELLIPSIS,2,957,quantifier_stranded:948; वाला_headless_participial:5; वाला_other:4,QUANT CASE / QUANT CASE W / W W / CASE W
+NP_ELLIPSIS,3,1466,quantifier_stranded:655; वाला_headless_participial:544; वाला_other:179,W W / W W W / W GEN / W CASE
+NP_ELLIPSIS,4,849,वाला_headless_participial:785; वाला_other:59; quantifier_stranded:5,VALA AUX / W W / W VALA AUX / VALA AUX PUNCT
+NP_ELLIPSIS,5,716,वाला_headless_participial:392; quantifier_stranded:210; वाला_other:98,W PUNCT / W PUNCT W / PUNCT W / W W PUNCT
+NULL_OBJECT,0,718,default_agreement:620; feminine_agreement_with_silent_object:91; plural_agreement_with_silent_object:7,W CASE_ERG V / CASE_ERG V / W CASE_ERG V AUX / CASE_ERG V AUX
+NULL_OBJECT,1,976,default_agreement:869; feminine_agreement_with_silent_object:96; plural_agreement_with_silent_object:11,W PUNCT / W PUNCT W / W W PUNCT W / W W PUNCT
+NULL_OBJECT,2,1634,default_agreement:1360; feminine_agreement_with_silent_object:225; plural_agreement_with_silent_object:49,W W / W CASE / W AUX / CASE W
+NULL_OBJECT,3,1100,default_agreement:992; feminine_agreement_with_silent_object:106; plural_agreement_with_silent_object:2,W W / W W W / W CASE_ERG AUX PUNCT / CASE_ERG AUX PUNCT
+NULL_OBJECT,4,565,default_agreement:529; feminine_agreement_with_silent_object:31; plural_agreement_with_silent_object:5,W CASE_ERG AUX AUX / CASE_ERG AUX AUX / CASE_ERG AUX AUX PUNCT / W W
+PRO_DROP_SUBJECT,0,503,2fam_discourse:404; 1sg_discourse:85; 1sg_shared_antecedent:14,FOC W / W FOC / W FOC W / W W
+PRO_DROP_SUBJECT,1,1018,2fam_discourse:773; 1sg_discourse:186; 1sg_shared_antecedent:59,W PUNCT / W PUNCT W / PUNCT W / W W
+PRO_DROP_SUBJECT,2,357,2fam_discourse:309; 1sg_discourse:39; 1sg_shared_antecedent:9,W CASE AUX / CASE AUX / W W CASE AUX / W W
+PRO_DROP_SUBJECT,3,1136,2fam_discourse:715; 1sg_discourse:216; 1sg_shared_antecedent:205,W W / V AUX / W V / W V AUX
+PRO_DROP_SUBJECT,4,1586,2fam_discourse:1298; 1sg_discourse:259; 1sg_shared_antecedent:29,W W / W W W / W GEN / GEN W
+PRO_DROP_SUBJECT,5,396,2fam_discourse:358; 1sg_discourse:38,CASE W AUX / W CASE W AUX / CASE W AUX PUNCT / CASE W
+SLUICING,0,2038,wh_fragment_question:911; embedded_uncertainty:852; matrix_with_correlate:264,WH PUNCT / W W / W WH / W WH PUNCT
+SLUICING,1,2793,embedded_uncertainty:1594; matrix_with_correlate:673; wh_fragment_question:517,W W / W W W / W GEN / W CASE
+STRIPPING,0,1218,contrastive_bare:1024; negative_नहीं:70; additive_भी:69,W W / W PUNCT W / PUNCT W / W PUNCT

@@ -1,0 +1,27 @@
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{check against \hdtb{} features} & \multicolumn{2}{c}{IndicCorp (millions)} \\ \cmidrule(lr){3-5}\cmidrule(l){6-7}
+Type & Subtype & $n$ & prec. & 95\% CI & candidates & precision-adj.\ [95\% CI] \\
+\midrule
+Copula omission & headline telegraphic & 75 & 0.00 & [0.00, 0.05] & 8.01 & -- \\
+Copula omission & under negation & \textcolor{black!45}{4$^\dagger$} & \textcolor{black!45}{0.00} & \textcolor{black!45}{[0.00, 0.49]} & 0.28 & -- \\
+\multicolumn{2}{@{}l}{\emph{Copula omission, all subtypes} (8.29M sentences)} & & & & 8.29 & \\ \addlinespace
+Imperative null subject & honorific \hi{आप} & 23 & 0.43 & [0.26, 0.63] & 0.74 & 0.32 [0.19, 0.47] \\
+Imperative null subject & familiar \hi{तुम} & 30 & 0.37 & [0.22, 0.55] & 0.99 & 0.36 [0.22, 0.54] \\
+\multicolumn{2}{@{}l}{\emph{Imperative null subject, all subtypes} (1.56M sentences)} & & & & 1.73 & \\ \addlinespace
+NP ellipsis & adjective stranded & \textcolor{black!45}{5$^\dagger$} & \textcolor{black!45}{1.00} & \textcolor{black!45}{[0.57, 1.00]} & 0.12 & -- \\
+NP ellipsis & quantifier stranded & 74 & 0.99 & [0.93, 1.00] & 2.26 & 2.23 [2.10, 2.25] \\
+NP ellipsis & \hi{वाला} other & 20 & 0.95 & [0.76, 0.99] & 0.73 & 0.70 [0.56, 0.73] \\
+NP ellipsis & \hi{वाला} headless participial & 142 & 0.67 & [0.59, 0.74] & 3.04 & 2.03 [1.79, 2.25] \\
+NP ellipsis & \hi{वाला} modifier stranded & \textcolor{black!45}{0$^\ddagger$} & -- & -- & $<$0.01 & -- \\
+\multicolumn{2}{@{}l}{\emph{NP ellipsis, all subtypes} (5.93M sentences)} & & & & 6.16 & \\ \addlinespace
+Null object & default agreement & 25 & 0.00 & [0.00, 0.13] & 0.67 & 0.00 [0.00, 0.09] \\
+Null object & feminine agreement with silent object & \textcolor{black!45}{5$^\dagger$} & \textcolor{black!45}{0.00} & \textcolor{black!45}{[0.00, 0.43]} & 0.09 & -- \\
+Null object & plural agreement with silent object & \textcolor{black!45}{1$^\dagger$} & \textcolor{black!45}{0.00} & \textcolor{black!45}{[0.00, 0.79]} & 0.01 & -- \\
+\multicolumn{2}{@{}l}{\emph{Null object, all subtypes} (0.76M sentences)} & & & & 0.77 & \\ \addlinespace
+Pro-drop subject & 1sg shared antecedent & 16 & 0.94 & [0.72, 0.99] & 0.42 & 0.40 [0.30, 0.42] \\
+Pro-drop subject & 1sg discourse & 41 & 0.05 & [0.01, 0.16] & 1.14 & 0.06 [0.02, 0.18] \\
+Pro-drop subject & 2fam discourse & 252 & 0.00 & [0.00, 0.01] & 5.39 & 0.00 [0.00, 0.08] \\
+\multicolumn{2}{@{}l}{\emph{Pro-drop subject, all subtypes} (6.66M sentences)} & & & & 6.95 & \\ \addlinespace
+\bottomrule
+\end{tabular}

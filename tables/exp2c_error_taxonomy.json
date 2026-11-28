@@ -1,0 +1,73 @@
+{
+ "false_detections_by_cause": {
+  "morphological ambiguity": 183,
+  "lexical ambiguity": 141,
+  "tokenisation/verb recognition: clause has a verb": 79,
+  "structural ambiguity: modifier has an overt head noun": 49,
+  "structural ambiguity: complex predicate (N+V)": 18,
+  "structural ambiguity: scrambled object (OSV)": 7,
+  "segmentation/chunking: overt object missed": 3,
+  "segmentation/chunking: no gold ergative clause": 3
+ },
+ "subtypes_by_cause": {
+  "tokenisation/verb recognition: clause has a verb": {
+   "COPULA_OMISSION/headline_telegraphic": 75,
+   "COPULA_OMISSION/under_negation": 4
+  },
+  "structural ambiguity: modifier has an overt head noun": {
+   "NP_ELLIPSIS/वाला_headless_participial": 47,
+   "NP_ELLIPSIS/quantifier_stranded": 1,
+   "NP_ELLIPSIS/वाला_other": 1
+  },
+  "lexical ambiguity": {
+   "PRO_DROP_SUBJECT/2fam_discourse": 70,
+   "PRO_DROP_SUBJECT/1sg_discourse": 39,
+   "IMPERATIVE_NULL_SUBJECT/familiar_तुम": 19,
+   "IMPERATIVE_NULL_SUBJECT/honorific_आप": 13
+  },
+  "morphological ambiguity": {
+   "PRO_DROP_SUBJECT/2fam_discourse": 182,
+   "PRO_DROP_SUBJECT/1sg_shared_antecedent": 1
+  },
+  "structural ambiguity: complex predicate (N+V)": {
+   "NULL_OBJECT/default_agreement": 14,
+   "NULL_OBJECT/feminine_agreement_with_silent_object": 3,
+   "NULL_OBJECT/plural_agreement_with_silent_object": 1
+  },
+  "segmentation/chunking: overt object missed": {
+   "NULL_OBJECT/default_agreement": 3
+  },
+  "structural ambiguity: scrambled object (OSV)": {
+   "NULL_OBJECT/default_agreement": 5,
+   "NULL_OBJECT/feminine_agreement_with_silent_object": 2
+  },
+  "segmentation/chunking: no gold ergative clause": {
+   "NULL_OBJECT/default_agreement": 3
+  }
+ },
+ "examples_by_cause": {
+  "tokenisation/verb recognition: clause has a verb": {
+   "की": 23,
+   "पहुंचे": 5,
+   "बने": 2,
+   "टहलीं": 1
+  },
+  "structural ambiguity: modifier has an overt head noun": {
+   "होने वाली ∅[N]": 8,
+   "करने वाले ∅[N]": 6,
+   "होने वाले ∅[N]": 5,
+   "होने वाला ∅[N]": 5
+  },
+  "lexical ambiguity": {
+   "गेहूं (NOUN)": 26,
+   "सहयोगी (NOUN)": 22,
+   "दो (NUM)": 17,
+   "सहयोगी (ADJ)": 16
+  },
+  "morphological ambiguity": {
+   "होगी (VERB, Person=3)": 161,
+   "होगी (AUX, Person=3)": 21,
+   "खाऊंगी (VERB, Person=3)": 1
+  }
+ }
+}

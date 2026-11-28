@@ -1,0 +1,25 @@
+{
+ "2fam_discourse": {
+  "होगी (VERB, Person=3)": 161,
+  "सहयोगी (NOUN, Person=3)": 22,
+  "होगी (AUX, Person=3)": 21,
+  "सहयोगी (ADJ, Person=-)": 16,
+  "उपयोगी (ADJ, Person=-)": 6,
+  "जोगी (PROPN, Person=3)": 6,
+  "बोगी (NOUN, Person=3)": 6,
+  "रस्तोगी (PROPN, Person=3)": 3
+ },
+ "1sg_discourse": {
+  "गेहूं (NOUN, Person=3)": 26,
+  "गेहूँ (NOUN, Person=3)": 5,
+  "गेहूं (ADJ, Person=3)": 2,
+  "हुमायूं (PROPN, Person=3)": 2,
+  "हुमायूँ (PROPN, Person=3)": 1,
+  "कुमाऊं (PROPN, Person=3)": 1,
+  "मड़ियाहूं (PROPN, Person=3)": 1,
+  "कुमायूं (PROPN, Person=3)": 1
+ },
+ "1sg_shared_antecedent": {
+  "खाऊंगी (VERB, Person=3)": 1
+ }
+}

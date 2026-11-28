@@ -1,0 +1,55 @@
+{
+ "triggers": {
+  "coord_GAPPING_BACKWARD_total": 487,
+  "coord_GAPPING_BACKWARD_has_cconj": 471,
+  "coord_GAPPING_FORWARD_total": 57,
+  "coord_GAPPING_FORWARD_has_cconj": 57,
+  "cop_total": 79,
+  "cop_gold_verbless": 0,
+  "np_total": 241,
+  "np_tree": 1,
+  "imp_total": 53,
+  "imp_gold_imp": 20,
+  "imp_gold_verb": 21,
+  "pro_total": 309,
+  "pro_verb": 200,
+  "pro_person12": 17,
+  "pro_person3": 183,
+  "pro_tree_agree": 12,
+  "coord_VERB_STRANDING_total": 74,
+  "coord_VERB_STRANDING_has_cconj": 72,
+  "pro_nonverb_ADJ": 29,
+  "pro_nonverb_NOUN": 64,
+  "coord_CONJ_REDUCTION_total": 28,
+  "coord_CONJ_REDUCTION_has_cconj": 27,
+  "pro_nonverb_PROPN": 16,
+  "nobj_total": 31,
+  "nobj_tree": 0,
+  "coord_STRIPPING_total": 2,
+  "coord_STRIPPING_has_cconj": 1
+ },
+ "examples": {
+  "pro_person3": [
+   "होगी",
+   "होगी",
+   "होगी",
+   "होगी",
+   "होगी",
+   "होगी",
+   "होगी",
+   "होगी"
+  ],
+  "pro_nonverb": [
+   "वेतनभोगी",
+   "सहयोगी",
+   "उपयोगी",
+   "गेहूं",
+   "हुमायूँ",
+   "सहयोगी",
+   "सहयोगी",
+   "प्रतियोगी"
+  ]
+ },
+ "n": 16649,
+ "any_heuristic": 1319
+}
